@@ -3,10 +3,8 @@
 <!-- badges: start -->
 [![R-CMD-check](https://github.com/diogoprov/lagprotest/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/diogoprov/lagprotest/actions/workflows/R-CMD-check.yaml)
 [![Codecov test coverage](https://codecov.io/gh/diogoprov/lagprotest/graph/badge.svg)](https://app.codecov.io/gh/diogoprov/lagprotest)
-<!-- Uncomment once lagprotest is on CRAN (the badges show an error or "null" before that):
 [![CRAN status](https://www.r-pkg.org/badges/version/lagprotest)](https://CRAN.R-project.org/package=lagprotest)
 [![CRAN downloads](https://cranlogs.r-pkg.org/badges/grand-total/lagprotest)](https://CRAN.R-project.org/package=lagprotest)
--->
 [![r-universe](https://diogoprov.r-universe.dev/badges/lagprotest)](https://diogoprov.r-universe.dev/lagprotest)
 [![Zenodo concept DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23860109.svg)](https://doi.org/10.5281/zenodo.23860109)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](https://opensource.org/license/mit)
@@ -34,7 +32,13 @@ Three permutation schemes are available:
 
 ## Installation
 
-From [r-universe](https://diogoprov.r-universe.dev/lagprotest):
+From [CRAN](https://CRAN.R-project.org/package=lagprotest):
+
+```r
+install.packages("lagprotest")
+```
+
+Or the latest build from [r-universe](https://diogoprov.r-universe.dev/lagprotest):
 
 ```r
 install.packages("lagprotest",
