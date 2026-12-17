@@ -55,8 +55,10 @@
 <li>Added <code>codemeta.json</code>.</li>
 </ul></div>
     <div class="section level2">
-<h2 class="pkg-version" data-toc-text="0.9.1" id="lagprotest-091">lagprotest 0.9.1<a class="anchor" aria-label="anchor" href="#lagprotest-091"></a></h2>
-<ul><li>Changes made against the rOpenSci standards for statistical software (general and time-series standards):
+<h2 class="pkg-version" data-toc-text="0.9.1" id="lagprotest-091">lagprotest 0.9.1<a class="anchor" aria-label="anchor" href="#lagprotest-091"></a></h2><p class="text-muted">CRAN release: 2026-12-15</p>
+<ul><li><p>First CRAN release (published on CRAN on 2026-12-15).</p></li>
+<li>
+<p>Changes made against the rOpenSci standards for statistical software (general and time-series standards):</p>
 <ul><li>Infinite values in <code>X</code> or <code>Y</code> are now an error with an informative message; before, they stopped <code><a href="../reference/lagged_protest.html">lagged_protest()</a></code> with an internal error. Missing values (<code>NA</code>, <code>NaN</code>) were and remain an error.</li>
 <li>Input with fewer than 3 rows is an error with an informative message.</li>
 <li>Data-frame columns that are numeric with a class (e.g., <code>difftime</code> or units) are used as plain numbers, with a message; list, factor and character columns give an error that names them.</li>

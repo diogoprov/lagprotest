@@ -22,7 +22,15 @@ Three permutation schemes are available:
 
 ## Installation
 
-From [r-universe](https://diogoprov.r-universe.dev/lagprotest):
+From [CRAN](https://CRAN.R-project.org/package=lagprotest):
+
+``` r
+
+install.packages("lagprotest")
+```
+
+Or the latest build from
+[r-universe](https://diogoprov.r-universe.dev/lagprotest):
 
 ``` r
 

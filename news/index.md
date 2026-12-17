@@ -28,8 +28,13 @@
 
 ## lagprotest 0.9.1
 
+CRAN release: 2026-12-15
+
+- First CRAN release (published on CRAN on 2026-12-15).
+
 - Changes made against the rOpenSci standards for statistical software
   (general and time-series standards):
+
   - Infinite values in `X` or `Y` are now an error with an informative
     message; before, they stopped
     [`lagged_protest()`](https://provetelab.org/lagprotest/reference/lagged_protest.md)
